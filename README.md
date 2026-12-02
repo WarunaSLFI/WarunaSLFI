@@ -14,6 +14,7 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🛵 [**Courier Pay Tracker**](https://github.com/WarunaSLFI/courier-pay-tracker) · [live](https://courier-pay-tracker-production.up.railway.app) | Shift and work-hour tracker for student couriers: login, multiple jobs, weekly chart and a yearly-limit warning. Server Actions, tested hour logic, CI, deployed on Railway | Next.js · TypeScript · Prisma · PostgreSQL · Vitest · Docker |
 | ⏱️ [**Time Tracker**](https://github.com/WarunaSLFI/time-tracker-fullstack) · [live](https://time-tracker-fullstack-production.up.railway.app) | Full-stack time tracking app: my own REST API with validation, 36 API tests, Docker and CI, deployed on Railway | React · Node.js · Express · PostgreSQL · Jest · Docker |
 | 🏆 [**RPS Analytics Dashboard**](https://github.com/WarunaSLFI/rps-analytics-dashboard) | Full-stack league analytics with a live SSE feed, cursor pagination and 104 Jest tests | React · TypeScript · Node.js · Express · Jest |
 | 📚 [**Study Planner SaaS**](https://github.com/WarunaSLFI/study-planner-saas) | Full-stack study planner for students | Next.js · TypeScript · Supabase · PostgreSQL |
@@ -31,6 +32,7 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
