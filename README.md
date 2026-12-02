@@ -14,8 +14,9 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🏆 [**RPS Analytics Dashboard**](https://github.com/WarunaSLFI/rps-analytics-dashboard) | Full-stack league analytics with a live SSE feed, cursor pagination and 104 Jest tests, deployed on Railway | React · TypeScript · Node.js · Express · Jest |
-| 📚 [**Study Planner SaaS**](https://github.com/WarunaSLFI/study-planner-saas) | Full-stack study planner for students | Next.js · TypeScript · Prisma · PostgreSQL |
+| ⏱️ [**Time Tracker**](https://github.com/WarunaSLFI/time-tracker-fullstack) · [live](https://time-tracker-fullstack-production.up.railway.app) | Full-stack time tracking app: my own REST API with validation, 36 API tests, Docker and CI, deployed on Railway | React · Node.js · Express · PostgreSQL · Jest · Docker |
+| 🏆 [**RPS Analytics Dashboard**](https://github.com/WarunaSLFI/rps-analytics-dashboard) | Full-stack league analytics with a live SSE feed, cursor pagination and 104 Jest tests | React · TypeScript · Node.js · Express · Jest |
+| 📚 [**Study Planner SaaS**](https://github.com/WarunaSLFI/study-planner-saas) | Full-stack study planner for students | Next.js · TypeScript · Supabase · PostgreSQL |
 | 💇 [**SalonPilot SaaS**](https://github.com/WarunaSLFI/salonpilot-saas) | Multi-tenant salon management: booking, staff attendance, POS invoicing and analytics | Next.js · TypeScript |
 | 🔍 [**CodeLens**](https://github.com/WarunaSLFI/codelens) | AI code reviewer that streams structured feedback token by token | React 19 · TypeScript · AI API |
 | 🌤️ [**Nimbus Weather**](https://github.com/WarunaSLFI/nimbus-weather) | Weather dashboard with live data, animated scenes and radar maps | Next.js · TypeScript · Open-Meteo |
@@ -34,6 +35,7 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 🤖 I use AI coding tools like Claude Code, OpenAI Codex and Gemini CLI every day to build, test and ship faster.
 
@@ -43,6 +45,5 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 
 ### 📫 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-warunaslfi.com-000000?style=flat-square)](https://warunaslfi.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-warunarathnamalala-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/warunarathnamalala/)
 [![Email](https://img.shields.io/badge/Email-warunaslfi@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:warunaslfi@gmail.com)
