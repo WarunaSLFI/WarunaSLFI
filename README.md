@@ -18,11 +18,8 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 | 💈 [**Barbershop Booking**](https://github.com/WarunaSLFI/barbershop-booking) · [live](https://barbershop-booking-production-3d5d07fc.up.railway.app/) | Mobile-friendly booking app for a barbershop. PostgreSQL row locks and a partial unique index stop double bookings, proven by a test that fires two requests at the same slot at once. Layered Express API (routes, services, repositories) with Zod validation, and one typed API contract shared with the React client. 26 tests, CI, Docker | React · TypeScript · Express · Zod · PostgreSQL · Docker |
 | 🛵 [**Courier Pay Tracker**](https://github.com/WarunaSLFI/courier-pay-tracker) · [live](https://courier-pay-tracker-production.up.railway.app) | Shift and work-hour tracker for student couriers: login, multiple jobs, weekly chart and a yearly-limit warning. Server Actions, tested hour logic, CI, deployed on Railway | Next.js · TypeScript · Prisma · PostgreSQL · Vitest · Docker |
 | ⏱️ [**Time Tracker**](https://github.com/WarunaSLFI/time-tracker-fullstack) · [live](https://time-tracker-fullstack-production.up.railway.app) | Full-stack time tracking app: my own REST API with validation, 36 API tests, Docker and CI, deployed on Railway | React · Node.js · Express · PostgreSQL · Jest · Docker |
-| 🏆 [**RPS Analytics Dashboard**](https://github.com/WarunaSLFI/rps-analytics-dashboard) | Full-stack league analytics with a live SSE feed, cursor pagination and 104 Jest tests | React · TypeScript · Node.js · Express · Jest |
-| 📚 [**Study Planner SaaS**](https://github.com/WarunaSLFI/study-planner-saas) | Full-stack study planner for students | Next.js · TypeScript · Supabase · PostgreSQL |
-| 💇 [**SalonPilot SaaS**](https://github.com/WarunaSLFI/salonpilot-saas) | Multi-tenant salon management: booking, staff attendance, POS invoicing and analytics | Next.js · TypeScript |
-| 🔍 [**CodeLens**](https://github.com/WarunaSLFI/codelens) | AI code reviewer that streams structured feedback token by token | React 19 · TypeScript · AI API |
-| 🌤️ [**Nimbus Weather**](https://github.com/WarunaSLFI/nimbus-weather) | Weather dashboard with live data, animated scenes and radar maps | Next.js · TypeScript · Open-Meteo |
+
+**More projects:** [RPS Analytics Dashboard](https://github.com/WarunaSLFI/rps-analytics-dashboard) (live SSE feed, 104 Jest tests) · [Study Planner SaaS](https://github.com/WarunaSLFI/study-planner-saas) · [SalonPilot SaaS](https://github.com/WarunaSLFI/salonpilot-saas) · [CodeLens](https://github.com/WarunaSLFI/codelens) (AI code reviewer) · [Nimbus Weather](https://github.com/WarunaSLFI/nimbus-weather)
 
 ---
 
