@@ -1,6 +1,6 @@
 # Hi, I'm Waruna 👋
 
-**Full-Stack Developer · 2+ Years Experience** | React · Next.js · TypeScript · Node.js · PostgreSQL | Student @ TAMK | Open to Junior & Internship Roles
+**Full-Stack Developer · 2+ Years Experience** | React · Next.js · Angular · TypeScript · Node.js · C# / .NET · PostgreSQL | Student @ TAMK | Open to Junior & Internship Roles
 
 I build web apps end to end, from React UI to deployed server, with 2.5 years of remote full-stack experience at **TechieLeaders**.
 
@@ -14,6 +14,7 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🎫 [**IT Helpdesk**](https://github.com/WarunaSLFI/it-helpdesk) · [live](https://it-helpdesk-production-f4fedb16.up.railway.app) | Ticket system for IT support: user / agent / admin roles, SLA deadlines with overdue alerts, internal notes, change history and a dashboard. 28 xUnit tests, CI, one-click demo accounts | C# · ASP.NET Core (.NET 11) · Angular 22 · EF Core · PostgreSQL · Docker |
 | 🛵 [**Courier Pay Tracker**](https://github.com/WarunaSLFI/courier-pay-tracker) · [live](https://courier-pay-tracker-production.up.railway.app) | Shift and work-hour tracker for student couriers: login, multiple jobs, weekly chart and a yearly-limit warning. Server Actions, tested hour logic, CI, deployed on Railway | Next.js · TypeScript · Prisma · PostgreSQL · Vitest · Docker |
 | ⏱️ [**Time Tracker**](https://github.com/WarunaSLFI/time-tracker-fullstack) · [live](https://time-tracker-fullstack-production.up.railway.app) | Full-stack time tracking app: my own REST API with validation, 36 API tests, Docker and CI, deployed on Railway | React · Node.js · Express · PostgreSQL · Jest · Docker |
 | 🏆 [**RPS Analytics Dashboard**](https://github.com/WarunaSLFI/rps-analytics-dashboard) | Full-stack league analytics with a live SSE feed, cursor pagination and 104 Jest tests | React · TypeScript · Node.js · Express · Jest |
@@ -28,6 +29,9 @@ I'm now a second-year Software Engineering student at **TAMK** in Tampere. I als
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
