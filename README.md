@@ -23,6 +23,7 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
     </td>
     <td valign="top" width="50%">
       <h3>🎫 <a href="https://github.com/WarunaSLFI/it-helpdesk">IT Helpdesk</a></h3>
+      <a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/WarunaSLFI/main/docs/screenshots/it-helpdesk-dashboard.png" alt="IT Helpdesk ticket queue with priorities, statuses and SLA deadlines" width="100%" /></a>
       <p>Ticket system with user, agent and admin roles, SLA deadlines and one-click demo accounts. 28 xUnit tests and CI.</p>
       <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
       C# · ASP.NET Core · Angular · PostgreSQL</p>
@@ -64,6 +65,8 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 
@@ -73,13 +76,9 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 English (fluent) · Finnish (A2) · Sinhala (native)
 
 Comfortable with AI-assisted development (Claude Code, OpenAI Codex, Gemini CLI). I still design the architecture and write the tests.
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-warunarathnamalala-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/warunarathnamalala/)
-[![Email](https://img.shields.io/badge/Email-warunaslfi@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:warunaslfi@gmail.com)
-[![CV](https://img.shields.io/badge/CV-Download-555555?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/WarunaSLFI/WarunaSLFI/blob/main/Waruna_Bandara_Rathnamalala_Software_Engineering_Intern_TAMK.pdf)
