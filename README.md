@@ -15,18 +15,18 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>💈 <a href="https://github.com/WarunaSLFI/barbershop-booking">Barbershop Booking</a></h3>
-      <a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><img src="https://raw.githubusercontent.com/WarunaSLFI/barbershop-booking/main/docs/screenshots/owner-dashboard.webp" alt="Owner dashboard for Barbershop Booking, showing booked and available slots" width="100%" /></a>
-      <p>Booking app where double-booking is impossible — a row lock and a unique index, proven by a concurrency test.</p>
-      <p><a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/barbershop-booking"><strong>Code</strong></a><br />
-      React · TypeScript · Express · PostgreSQL</p>
+      <h3>🎫 <a href="https://github.com/WarunaSLFI/it-helpdesk">IT Helpdesk</a></h3>
+      <a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/it-helpdesk/main/docs/screenshots/reports.webp" alt="IT Helpdesk reports page with created vs resolved chart, SLA by priority and agent workload" width="100%" /></a>
+      <p>Ticket system with user, agent and admin roles and SLA deadlines. Live updates over SignalR, a reports page with hand-built SVG charts, 38 xUnit tests and Playwright end-to-end tests in CI.</p>
+      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
+      C# · ASP.NET Core · SignalR · Angular · PostgreSQL</p>
     </td>
     <td valign="top" width="50%">
-      <h3>🎫 <a href="https://github.com/WarunaSLFI/it-helpdesk">IT Helpdesk</a></h3>
-      <a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/WarunaSLFI/main/docs/screenshots/it-helpdesk-dashboard.png" alt="IT Helpdesk ticket queue with priorities, statuses and SLA deadlines" width="100%" /></a>
-      <p>Ticket system with user, agent and admin roles, SLA deadlines and one-click demo accounts. 28 xUnit tests and CI.</p>
-      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
-      C# · ASP.NET Core · Angular · PostgreSQL</p>
+      <h3>💈 <a href="https://github.com/WarunaSLFI/barbershop-booking">Barbershop Booking</a></h3>
+      <a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><img src="https://raw.githubusercontent.com/WarunaSLFI/barbershop-booking/main/docs/screenshots/owner-dashboard.webp" alt="Owner dashboard for Barbershop Booking, showing booked and available slots" width="100%" /></a>
+      <p>Booking app where double-booking is impossible — a row lock and a unique index, proven by a concurrency test and by two real browsers racing for the same slot. Playwright and axe accessibility checks in CI.</p>
+      <p><a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/barbershop-booking"><strong>Code</strong></a><br />
+      React · TypeScript · Express · PostgreSQL</p>
     </td>
   </tr>
   <tr>
@@ -75,6 +75,7 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
