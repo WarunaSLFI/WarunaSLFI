@@ -32,8 +32,8 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
   <tr>
     <td valign="top" width="50%">
       <h3>🛵 <a href="https://github.com/WarunaSLFI/courier-pay-tracker">Courier Pay Tracker</a></h3>
-      <a href="https://courier-pay-tracker-production.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/WarunaSLFI/main/docs/screenshots/courier-dashboard.png" alt="Courier Pay Tracker dashboard with weekly and yearly hours against the 30 h and 1,560 h limits" width="100%" /></a>
-      <p>For student couriers: log shifts from every job and stay under the 30 h / 1,560 h limits. Tested hour logic, CI, live on Railway.</p>
+      <a href="https://courier-pay-tracker-production.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/courier-pay-tracker/main/docs/screenshots/dashboard.png" alt="Courier Pay Tracker dashboard with hours against the 30 h and 1,560 h limits, pay this week and this year, and € per hour" width="100%" /></a>
+      <p>For student couriers: log shifts with their pay, see the real € per hour, and stay under the 30 h / 1,560 h limits. Unit tests, plus Playwright and axe accessibility tests on desktop and mobile in CI.</p>
       <p><a href="https://courier-pay-tracker-production.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/courier-pay-tracker"><strong>Code</strong></a><br />
       Next.js · TypeScript · Prisma · PostgreSQL</p>
     </td>
