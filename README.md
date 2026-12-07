@@ -17,14 +17,14 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
     <td valign="top" width="50%">
       <h3>🎫 <a href="https://github.com/WarunaSLFI/it-helpdesk">IT Helpdesk</a></h3>
       <a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/it-helpdesk/main/docs/screenshots/reports.webp" alt="IT Helpdesk reports page with created vs resolved chart, SLA by priority and agent workload" width="100%" /></a>
-      <p>Ticket system with user, agent and admin roles and SLA deadlines. Live updates over SignalR, a reports page with hand-built SVG charts, 38 xUnit tests and Playwright end-to-end tests in CI.</p>
-      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
+      <p>Ticket system with user, agent and admin roles and SLA deadlines. Live updates over SignalR, a reports page with hand-built SVG charts, OpenAPI docs that show who can call each endpoint, and JSON logs with request ids. 49 xUnit tests and Playwright end-to-end tests in CI.</p>
+      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://it-helpdesk-production-f4fedb16.up.railway.app/docs"><strong>API docs</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
       C# · ASP.NET Core · SignalR · Angular · PostgreSQL</p>
     </td>
     <td valign="top" width="50%">
       <h3>💈 <a href="https://github.com/WarunaSLFI/barbershop-booking">Barbershop Booking</a></h3>
       <a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><img src="https://raw.githubusercontent.com/WarunaSLFI/barbershop-booking/main/docs/screenshots/owner-dashboard.webp" alt="Owner dashboard for Barbershop Booking, showing booked and available slots" width="100%" /></a>
-      <p>Booking app where double-booking is impossible — a row lock and a unique index, proven by a concurrency test and by two real browsers racing for the same slot. Playwright and axe accessibility checks in CI.</p>
+      <p>Booking app where double-booking is impossible — a row lock and a unique index, proven by a concurrency test and by two real browsers racing for the same slot. The demo's owner dashboard runs on the real API, on its own database schema that resets daily. Playwright and axe accessibility checks in CI.</p>
       <p><a href="https://barbershop-booking-production-3d5d07fc.up.railway.app/"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/barbershop-booking"><strong>Code</strong></a><br />
       React · TypeScript · Express · PostgreSQL</p>
     </td>
@@ -33,16 +33,16 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
     <td valign="top" width="50%">
       <h3>🛵 <a href="https://github.com/WarunaSLFI/courier-pay-tracker">Courier Pay Tracker</a></h3>
       <a href="https://courier-pay-tracker-production.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/courier-pay-tracker/main/docs/screenshots/dashboard.png" alt="Courier Pay Tracker dashboard with hours against the 30 h and 1,560 h limits, pay this week and this year, and € per hour" width="100%" /></a>
-      <p>For student couriers: log shifts with their pay, see the real € per hour, and stay under the 30 h / 1,560 h limits. Unit tests, plus Playwright and axe accessibility tests on desktop and mobile in CI.</p>
+      <p>For student couriers: log shifts with their pay, see the real € per hour before and after work costs, and stay under the 30 h / 1,560 h limits. One-click demo account with four months of sample data, CSV export. Unit tests, plus Playwright and axe accessibility tests on desktop and mobile in CI.</p>
       <p><a href="https://courier-pay-tracker-production.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/courier-pay-tracker"><strong>Code</strong></a><br />
       Next.js · TypeScript · Prisma · PostgreSQL</p>
     </td>
     <td valign="top" width="50%">
       <h3>⏱️ <a href="https://github.com/WarunaSLFI/time-tracker-fullstack">Time Tracker</a></h3>
       <a href="https://time-tracker-fullstack-production.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/time-tracker-fullstack/main/docs/screenshots/tasks.png" alt="Time Tracker tasks view, with tags and running timers" width="100%" /></a>
-      <p>Tasks, tags and timers, with 36 API tests, Docker and CI.</p>
+      <p>Tasks, tags and timers. Strict TypeScript client, tags in a join table with versioned SQL migrations, 46 API tests and 55 client tests, Docker and CI.</p>
       <p><a href="https://time-tracker-fullstack-production.up.railway.app"><strong>Live demo</strong></a> · <a href="https://github.com/WarunaSLFI/time-tracker-fullstack"><strong>Code</strong></a><br />
-      React · Express · PostgreSQL</p>
+      React · TypeScript · Express · PostgreSQL</p>
     </td>
   </tr>
 </table>
