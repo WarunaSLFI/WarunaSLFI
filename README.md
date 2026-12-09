@@ -1,6 +1,6 @@
 # Hi, I'm Waruna
 
-I'm a Software Engineering student at **TAMK** in Tampere. I build and deploy full-stack apps with TypeScript, React, Next.js, Node.js and PostgreSQL — with tests, CI and a live demo on every featured project.
+I'm a Software Engineering student at **TAMK** in Tampere. I build and deploy full-stack apps with TypeScript, React, Next.js, Node.js, C#/.NET and PostgreSQL — with tests, CI and a live demo on every featured project, and Azure with Terraform for IT Helpdesk.
 
 I also have 2.5 years of part-time remote full-stack experience at **TechieLeaders**, and a BSc in Computer Science from the University of Derby.
 
@@ -17,9 +17,9 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
     <td valign="top" width="50%">
       <h3>🎫 <a href="https://github.com/WarunaSLFI/it-helpdesk">IT Helpdesk</a></h3>
       <a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><img src="https://raw.githubusercontent.com/WarunaSLFI/it-helpdesk/main/docs/screenshots/reports.webp" alt="IT Helpdesk reports page with created vs resolved chart, SLA by priority and agent workload" width="100%" /></a>
-      <p>Ticket system with user, agent and admin roles and SLA deadlines. Live updates over SignalR, a reports page with hand-built SVG charts, OpenAPI docs that show who can call each endpoint, and JSON logs with request ids. 49 xUnit tests and Playwright end-to-end tests in CI.</p>
-      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://it-helpdesk-production-f4fedb16.up.railway.app/docs"><strong>API docs</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
-      C# · ASP.NET Core · SignalR · Angular · PostgreSQL</p>
+      <p>Ticket system with user, agent and admin roles and SLA deadlines. Live updates over SignalR and a reports page with hand-built SVG charts. Ticket emails go through a transactional outbox and Azure Service Bus, so none are lost if the app crashes. Runs on Azure Container Apps, set up with Terraform and deployed by GitHub Actions with OIDC (no stored keys). 88 xUnit tests and Playwright end-to-end tests in CI.</p>
+      <p><a href="https://it-helpdesk-production-f4fedb16.up.railway.app"><strong>Live demo</strong></a> · <a href="https://ca-helpdesk.wittytree-a816fb6f.polandcentral.azurecontainerapps.io"><strong>On Azure</strong></a> · <a href="https://it-helpdesk-production-f4fedb16.up.railway.app/docs"><strong>API docs</strong></a> · <a href="https://github.com/WarunaSLFI/it-helpdesk"><strong>Code</strong></a><br />
+      C# · ASP.NET Core · Angular · PostgreSQL · Azure · Terraform</p>
     </td>
     <td valign="top" width="50%">
       <h3>💈 <a href="https://github.com/WarunaSLFI/barbershop-booking">Barbershop Booking</a></h3>
@@ -71,13 +71,15 @@ I also have 2.5 years of part-time remote full-stack experience at **TechieLeade
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 
-**Quality and delivery**
+**Quality, cloud and delivery**
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
